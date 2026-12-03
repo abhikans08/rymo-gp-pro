@@ -6183,32 +6183,32 @@ LOAD C:/ST/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
  .debug_line    0x000123e8     0x1983 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o
  .debug_line    0x00013d6b     0x2652 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
 
-.debug_str      0x00000000    0x9a138
- .debug_str     0x00000000    0x9a138 ./Core/Src/ACS712.o
+.debug_str      0x00000000    0x9a166
+ .debug_str     0x00000000    0x9a166 ./Core/Src/ACS712.o
                               0x91cbe (size before relaxing)
- .debug_str     0x0009a138    0x96467 ./Core/Src/Application.o
- .debug_str     0x0009a138    0x92281 ./Core/Src/Cluch_Brake_Interface.o
- .debug_str     0x0009a138    0x92418 ./Core/Src/Encoder_interface.o
- .debug_str     0x0009a138    0x91eb6 ./Core/Src/HX_711.o
- .debug_str     0x0009a138    0x95343 ./Core/Src/Modes.o
- .debug_str     0x0009a138    0x92241 ./Core/Src/adc_user.o
- .debug_str     0x0009a138    0x93198 ./Core/Src/main.o
- .debug_str     0x0009a138    0x91dbb ./Core/Src/pid.o
- .debug_str     0x0009a138    0x92be2 ./Core/Src/stm32f4xx_hal_msp.o
- .debug_str     0x0009a138    0x9250c ./Core/Src/stm32f4xx_it.o
- .debug_str     0x0009a138    0x917f7 ./Core/Src/system_stm32f4xx.o
- .debug_str     0x0009a138    0x922a5 ./Core/Src/timer_user.o
- .debug_str     0x0009a138    0x92368 ./Core/Src/uart_user.o
- .debug_str     0x0009a138       0x70 ./Core/Startup/startup_stm32f401cbux.o
- .debug_str     0x0009a138    0x921c3 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
- .debug_str     0x0009a138    0x91d7c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.o
- .debug_str     0x0009a138    0x91ee4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
- .debug_str     0x0009a138    0x91ba9 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
- .debug_str     0x0009a138    0x9191c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
- .debug_str     0x0009a138    0x91bd5 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
- .debug_str     0x0009a138    0x92b09 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o
- .debug_str     0x0009a138    0x92325 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o
- .debug_str     0x0009a138    0x92162 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
+ .debug_str     0x0009a166    0x96469 ./Core/Src/Application.o
+ .debug_str     0x0009a166    0x92281 ./Core/Src/Cluch_Brake_Interface.o
+ .debug_str     0x0009a166    0x92418 ./Core/Src/Encoder_interface.o
+ .debug_str     0x0009a166    0x91eb6 ./Core/Src/HX_711.o
+ .debug_str     0x0009a166    0x95343 ./Core/Src/Modes.o
+ .debug_str     0x0009a166    0x92241 ./Core/Src/adc_user.o
+ .debug_str     0x0009a166    0x93198 ./Core/Src/main.o
+ .debug_str     0x0009a166    0x91dbb ./Core/Src/pid.o
+ .debug_str     0x0009a166    0x92be2 ./Core/Src/stm32f4xx_hal_msp.o
+ .debug_str     0x0009a166    0x9250c ./Core/Src/stm32f4xx_it.o
+ .debug_str     0x0009a166    0x917f7 ./Core/Src/system_stm32f4xx.o
+ .debug_str     0x0009a166    0x922a5 ./Core/Src/timer_user.o
+ .debug_str     0x0009a166    0x92368 ./Core/Src/uart_user.o
+ .debug_str     0x0009a166       0x70 ./Core/Startup/startup_stm32f401cbux.o
+ .debug_str     0x0009a166    0x921c3 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+ .debug_str     0x0009a166    0x91d7c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.o
+ .debug_str     0x0009a166    0x91ee4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+ .debug_str     0x0009a166    0x91ba9 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+ .debug_str     0x0009a166    0x9191c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+ .debug_str     0x0009a166    0x91bd5 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+ .debug_str     0x0009a166    0x92b09 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o
+ .debug_str     0x0009a166    0x92325 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o
+ .debug_str     0x0009a166    0x92162 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/ACS712.o
