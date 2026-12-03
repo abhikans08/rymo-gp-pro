@@ -1,0 +1,3 @@
+../Core/Src/Cluch_Brake_Interface.c:48:6:UX_Cluch_Break_Init	8	static
+../Core/Src/Cluch_Brake_Interface.c:55:6:SetBreakResistance	16	static
+../Core/Src/Cluch_Brake_Interface.c:94:6:SetMotorSpeed	16	static
