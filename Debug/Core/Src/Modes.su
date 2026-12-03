@@ -1,0 +1,15 @@
+../Core/Src/Modes.c:79:6:DynamicResistanceMode	8	static
+../Core/Src/Modes.c:93:6:RangeStrenghtCalibMode	8	static
+../Core/Src/Modes.c:335:6:CheckEndRange	8	static
+../Core/Src/Modes.c:351:6:AssistiveMode	16	static
+../Core/Src/Modes.c:416:9:GetPwmChangeLimit	16	static
+../Core/Src/Modes.c:437:6:PassiveMode	32	static
+../Core/Src/Modes.c:482:6:TriggeredPassiveMode	8	static
+../Core/Src/Modes.c:544:6:ElasticMode	24	static
+../Core/Src/Modes.c:593:6:RomAssessment	24	static
+../Core/Src/Modes.c:659:6:StrenghtAssessement	8	static
+../Core/Src/Modes.c:715:6:AssistiveResistiveMode	8	static
+../Core/Src/Modes.c:772:9:CheckStrenghtAssistive	16	static
+../Core/Src/Modes.c:802:9:CheckStrenghtPassive	16	static
+../Core/Src/Modes.c:833:6:CountRep	16	static
+../Core/Src/Modes.c:1069:16:abs_32	24	static

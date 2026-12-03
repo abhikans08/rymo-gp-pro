@@ -1,0 +1,6 @@
+../Core/Src/Encoder_interface.c:59:6:HAL_TIM_IC_CaptureCallback	16	static
+../Core/Src/Encoder_interface.c:65:6:UX_Encoder_Init	4	static
+../Core/Src/Encoder_interface.c:71:9:Read_Encoder_count	4	static
+../Core/Src/Encoder_interface.c:76:6:SetEncoderOffset	8	static
+../Core/Src/Encoder_interface.c:82:9:GetEncoderPositionInDegrees	16	static
+../Core/Src/Encoder_interface.c:95:6:DriveMotor	16	static

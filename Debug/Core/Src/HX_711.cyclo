@@ -1,0 +1,7 @@
+../Core/Src/HX_711.c:65:6:HAL_GPIO_EXTI_Callback	3
+../Core/Src/HX_711.c:76:6:UX_HX_711_Init	1
+../Core/Src/HX_711.c:81:6:UX_HX_711_Calib	1
+../Core/Src/HX_711.c:86:9:UX_HX_711_Read	4
+../Core/Src/HX_711.c:125:9:ReturnValfromTwosCompl	2
+../Core/Src/HX_711.c:153:7:calculatedTorque	1
+../Core/Src/HX_711.c:158:6:DisplayHX711Read	2
